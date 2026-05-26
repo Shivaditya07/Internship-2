@@ -1,0 +1,4 @@
+# TEXT ABOUT GIT AND GITHUB
+After running, a file named "git_info.txt" will be created with:
+Git is a distributed version control system that helps track changes in source code during software development.
+GitHub is a cloud-based hosting service for Git repositories, enabling collaboration, code sharing, and project management.

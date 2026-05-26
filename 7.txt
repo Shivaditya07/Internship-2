@@ -1,0 +1,18 @@
+# THE USES OF GIT
+1. Version Control:
+GIT helps track changes in source code, allowing developers to maintain a complete history of modifications.
+---------->
+2. Collaboration:
+Multiple developers can work on the same project simultaneously without overwriting eachother's work.
+---------->
+3. Branching & Recovery:
+Since GIT is distributed, every developer has a full copy of the repository, making it easier to recover code if needed.
+---------->
+4. Code Integrity:
+GIT uses checksums to ensure that code changes are tracked securely and reliably.
+---------->
+5. Productivity:
+By automating version control, GIT reduces manual effort and helps team deliver projects faster.
+---------->
+CONCLUSION:
+GIT is a powerful tool that improves teamwork, ensures code saftey, and streamlines the software development process.
